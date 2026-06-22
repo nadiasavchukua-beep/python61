@@ -1,1 +1,1 @@
-print('Hello from newbranch')
+print('Hello from master and newbranch')
